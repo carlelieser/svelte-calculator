@@ -3,7 +3,7 @@
 
 	const columns = $derived(
 		variant === 'basic' ? 'repeat(4, 1fr)'
-		: variant === 'scientific' ? 'repeat(5, 1fr)'
+		: variant === 'scientific' ? 'repeat(10, 1fr)'
 		: undefined
 	);
 </script>

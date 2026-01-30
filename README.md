@@ -67,7 +67,7 @@ be replaced with a `child` snippet:
 | `Calculator.Root`      | Root provider. Creates `CalculatorState` and sets context.                                                                |
 | `Calculator.Container` | Outer wrapper. Accepts an optional `class` prop.                                                                          |
 | `Calculator.Display`   | Shows the current expression and result.                                                                                  |
-| `Calculator.Body`      | CSS grid for buttons. `variant="basic"` = 4 columns, `variant="scientific"` = 5 columns.                                  |
+| `Calculator.Body`      | CSS grid for buttons. `variant="basic"` = 4 columns, `variant="scientific"` = 10 columns.                                  |
 | `Calculator.Button`    | Dispatches an operation on click. Props: `operation`, `secondary`, `label`, `secondaryLabel`, `variant`, `span`, `child`. |
 
 ## Operations
