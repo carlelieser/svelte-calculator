@@ -9,6 +9,9 @@ node_modules
 /dist
 /package
 
+# IDE
+.idea/
+
 # OS
 .DS_Store
 Thumbs.db
